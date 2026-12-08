@@ -1,0 +1,12 @@
+Debug/
+Release/
+*.o
+*.obj
+*.out
+*.axf
+*.map
+*.d
+*.lst
+*.uvguix.*
+.settings/
+.theia/
